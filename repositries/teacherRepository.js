@@ -11,6 +11,7 @@ export default class TeacherRepository extends Repository {
       include: [
         {
           model: User,
+          as: "user",
           attributes: ['firstName', 'lastName', 'email']
         }
       ]

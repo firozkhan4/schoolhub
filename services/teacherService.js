@@ -11,7 +11,7 @@ export default class TeacherService {
   // GET ALL TEACHERS
   // -----------------------------
   async getAll() {
-    return await this.teacherRepository.findAll();
+    return await this.teacherRepository.findAllWithName();
   }
 
   // -----------------------------
